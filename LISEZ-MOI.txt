@@ -1,0 +1,12 @@
+Opportuna — code source de la version publiée
+
+1. Installez Node.js 24.
+2. Ouvrez le dossier extrait dans VS Code.
+3. Dans le terminal du dossier contenant package.json, lancez npm run dev
+4. Ouvrez http://localhost:5173 dans le navigateur.
+5. Utilisez Ctrl+C pour arrêter le serveur. Relancez-le après modification.
+
+Aucun npm install nécessaire. Le serveur local conserve vos fiches dans opportuna.sqlite sur cet ordinateur. Ne partagez pas ce fichier. Utilisez des données fictives sur un réseau de confiance. La version publiée utilise Cloudflare D1. Aucune donnée personnelle de candidature n’est exportée.
+
+index.html contient la structure, style.css la présentation, app.js les écrans et interactions, icons.js les icônes Lucide.
+server.js gère les données, dev.js le serveur local, build.js la génération du site et drizzle le schéma SQL.
