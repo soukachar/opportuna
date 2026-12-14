@@ -121,6 +121,43 @@ build.js
 Génération des fichiers dans dist/
 
 drizzle/0001_tracker.sql
+## 🗄️ Database – SQLite
+
+Opportuna uses SQLite for local data persistence through
+the built-in Node.js `node:sqlite` module.
+
+### Database features
+
+- Automatic database creation
+- Persistent storage of applications and freelance opportunities
+- Storage of reusable message templates
+- Data retrieval through REST API endpoints
+- Protection against conflicting updates
+
+### Database structure
+
+| Column | Type | Description |
+|--------|------|-------------|
+| id | INTEGER | Primary key |
+| rev | INTEGER | Revision number |
+| data | TEXT | Application data stored as JSON |
+
+### Database configuration
+
+The `opportuna.sqlite` file is automatically created
+when the application starts.
+
+No additional database installation is required.
+
+### Data privacy
+
+The SQLite database is excluded from version control
+using `.gitignore` to protect personal information.
+
+### GitHub Pages
+
+The GitHub Pages demo uses localStorage, while the
+local Node.js application uses SQLite.
 
 Définition de la table SQLite
 
